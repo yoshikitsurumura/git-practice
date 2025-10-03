@@ -9,3 +9,6 @@ This repository is for practicing Git commands and workflows.
 - Pushing to remote repositories
 - Creating pull requests
 - Branch management
+
+## Branch Information
+- This content was added on the feature branch
